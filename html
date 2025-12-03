@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft Lag Annihilator Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">Minecraft Lag Annihilator Pro 💥</h1>
+        
+        <div class="action-box" id="modBossBox">
+            <h2>ALL MOD BOSS FIX LAG</h2>
+            <p>One-click solution for all your Minecraft lag problems</p>
+        </div>
+
+        <div class="action-box" id="webFixBox">
+            <h2>Fix Lag Via Web</h2>
+            <p>Advanced lag removal through our proprietary system</p>
+        </div>
+
+        <div id="terminal" class="hidden">
+            <div id="terminal-content"></div>
+            <div id="progress-container" class="hidden">
+                <div id="progress-bar"></div>
+                <span id="progress-text">0%</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="fireworks" class="hidden"></div>
+
+    <script>
+        document.getElementById('modBossBox').addEventListener('click', function() {
+            window.open('https://drive.google.com/drive/folders/1HUJeF7rldUKXKIJ_rRhAXasIuakahqAa?usp=drive_link', '_blank');
+        });
+
+        document.getElementById('webFixBox').addEventListener('click', function() {
+            document.getElementById('terminal').classList.remove('hidden');
+            document.getElementById('progress-container').classList.remove('hidden');
+            startTerminal();
+        });
+    </script>
+<script src="https://huggingface.co/deepsite/deepsite-badge.js"></script>
+</body>
+</html>
